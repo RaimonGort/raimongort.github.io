@@ -37,6 +37,14 @@ h1,h2{
 }
 
 a{color:inherit;}
+.about-item a{
+  color:var(--ink);
+  text-decoration:underline;
+  text-decoration-color:var(--amber);
+  text-decoration-thickness:2px;
+  text-underline-offset:2px;
+}
+.about-item a:hover{color:var(--amber-ink);}
 
 /* ---- masthead ---- */
 .masthead{
